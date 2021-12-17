@@ -9,4 +9,14 @@ We simply do not agree with the MultiMC maintainer's attitude, and believe the s
 
 <img src="https://file.swurl.xyz/1a85d58df6535fcb/aur_insults.png" alt="resorts to insults on people who try to make the package more free.">
 
+<img src="https://file.swurl.xyz/d18d1ce659a9656f/meta.png" alt="Explicitly breaking metadata to harm the end user's experience.">
+
+<img src="https://file.swurl.xyz/36802e45e55534b3/anti_free_software.png" alt="Anti-Free Software approach. Maintainer also works for Microsoft and has to make deals with them.">
+
+<img src="https://file.swurl.xyz/2a32f733b3f0a2dc/breaking.png" alt="Maintainer implies a potential inbuilt breakage of multimc-bin in the future.">
+
+The maintainer also blacklisted me from forking the repository after I made this fork.
+
+<img src="https://file.swurl.xyz/48c8cbb77abfc28e/fork.png" alt="blacklisted from repo">
+
 This project is **not** endorsed by MultiMC. The maintainer does not like anyone forking, let alone people forking for the purpose of user freedom, and has previously stated he disapproves of this fork.
