@@ -7,9 +7,10 @@
 - [ ] Remove references to MultiMC
 - [ ] Change up packaging, remove the install script junk
 - [ ] Meson
-- [ ] AppImage and RPM package
+- [ ] RPM & FreeBSD packages
 - [ ] Get the updater working on portable builds
-- [x] Flatpak, .deb, ebuild, and AUR packages
+- [ ] Add instructions for building an AppImage
+- [x] Flatpak, AppImage, .deb, ebuild, and AUR packages
 - [x] Permanent name
 - [x] Long-term solution for the MSA client ID issue
 - [x] Figure out a way to switch to GPL.
