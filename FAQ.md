@@ -20,3 +20,12 @@ The maintainer also blacklisted me from forking the repository after I made this
 <img src="https://file.swurl.xyz/48c8cbb77abfc28e/fork.png" alt="blacklisted from repo">
 
 This project is **not** endorsed by MultiMC. The maintainer does not like anyone forking, let alone people forking for the purpose of user freedom, and has previously stated he disapproves of this fork.
+
+**UPDATE**: And now, it's confirmed. MultiMC has blocked PolyMC from accessing meta.
+
+<img src="https://file.swurl.xyz/33f9bfe731a5cc63/meta_blocked.png" alt="blocked from meta">
+
+Griffin on Matrix confirmed this, with a `curl` and PolyMC's user agent:
+
+```C:\Users\tsira>curl -A "PolyMC/1.0.5" https://meta.multimc.org/v1/index.json
+error code: 1020```
