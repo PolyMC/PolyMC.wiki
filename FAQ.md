@@ -27,5 +27,7 @@ This project is **not** endorsed by MultiMC. The maintainer does not like anyone
 
 Griffin on Matrix confirmed this, with a `curl` and PolyMC's user agent:
 
-```C:\Users\tsira>curl -A "PolyMC/1.0.5" https://meta.multimc.org/v1/index.json
-error code: 1020```
+```
+C:\Users\tsira>curl -A "PolyMC/1.0.5" https://meta.multimc.org/v1/index.json
+error code: 1020
+```
