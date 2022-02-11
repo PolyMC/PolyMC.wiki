@@ -1,11 +1,11 @@
 ## todo
-- [ ] Permanent icon
+- [X] Permanent icon
 - [ ] Style the logo for different icon styles.
-- [ ] Packaging for MacOS
-- [ ] Testing for the Windows package
-- [ ] Stop relying on MultiMC-Hosted metadata services
-- [ ] Remove references to MultiMC
-- [ ] Change up packaging, remove the install script junk
+- [X] Packaging for MacOS
+- [X] Testing for the Windows package
+- [X] Stop relying on MultiMC-Hosted metadata services
+- [X] Remove references to MultiMC
+- [X] Change up packaging, remove the install script junk
 - [ ] Meson
 - [ ] FreeBSD package
 - [ ] Get the updater working on portable builds
