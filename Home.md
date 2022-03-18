@@ -1,0 +1,1 @@
+The Wiki has moved to [polymc.org/wiki](https://polymc.org/wiki)!
